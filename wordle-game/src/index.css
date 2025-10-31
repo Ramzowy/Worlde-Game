@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@theme {
+  --color-genoa: oklch(44.795% 0.06891 200.44);
+  --color-genoa-50: oklch(80.052% 0.10933 200.39);
+  --color-genoa-100: oklch(78.519% 0.11502 200.04);
+  --color-genoa-200: oklch(73.833% 0.11714 200.59);
+  --color-genoa-300: oklch(64.552% 0.10169 200.84);
+  --color-genoa-400: oklch(54.866% 0.08587 200.15);
+  --color-genoa-500: oklch(44.795% 0.06891 200.44);
+  --color-genoa-600: oklch(29.883% 0.04337 199.88);
+  --color-genoa-700: oklch(12.516% 0.01443 195.47);
+  --color-genoa-800: oklch(0% 0 none);
+  --color-genoa-900: oklch(0% 0 none);
+}
+
+* {
+  /* margin: 0;
+  padding: 0; */
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  height: 100vh;
+  max-width: 100vw;
+  background-color: var(--color-genoa-700);
+}
+
+/* Letter entry animation */
+@keyframes popIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.letter-animation {
+  animation: popIn 0.1s ease-in-out;
+}
+
+/* Shake animation for invalid words */
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  15%,
+  45%,
+  75% {
+    transform: translateX(-4px);
+  }
+  30%,
+  60%,
+  90% {
+    transform: translateX(4px);
+  }
+}
+.shake-animation {
+  animation: shake 0.5s ease-in-out;
+}
